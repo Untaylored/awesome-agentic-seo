@@ -49,6 +49,7 @@ Tools that track how AI engines cite your brand and tell you how to show up more
 Platforms for assembling your own SEO agents instead of buying a fixed one.
 
 - [AirOps](https://www.airops.com) - Build multi-step SEO content agents and workflows that run on your own data and brand rules.
+- [NotFair](https://github.com/nowork-studio/notfair-plugin) - Runs full-site SEO audits in Claude Code, Codex, and compatible agents using live Search Console, URL Inspection, crawl, PageSpeed, metadata, schema, and search-intent data, then ranks the fixes.
 
 ## Related lists
 
